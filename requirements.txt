@@ -1,0 +1,6 @@
+mcp
+httpx
+xmltodict
+python-dotenv
+starlette
+uvicorn
